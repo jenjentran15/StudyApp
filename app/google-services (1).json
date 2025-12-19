@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "757760875596",
+    "project_id": "studysessionorganizer",
+    "storage_bucket": "studysessionorganizer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:757760875596:android:5d876482bd359eb7fda8e9",
+        "android_client_info": {
+          "package_name": "com.example.studysession"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQ00dltw85a3gPFEga6iAJdVbTdPN1FaQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

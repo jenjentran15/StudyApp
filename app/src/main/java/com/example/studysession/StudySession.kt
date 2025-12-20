@@ -3,7 +3,7 @@ data class StudySession(
     val id: String = "",
     val subjectId: String = "",
     val title: String = "",
-    val notes: String = "",
+    val notes: String? = "",
     val durationMinutes: Int = 0,
     val rating: Int = 0,
     val date: Long = System.currentTimeMillis(),
@@ -13,7 +13,7 @@ data class StudySession(
         return mapOf(
             "subjectId" to subjectId,
             "title" to title,
-            "notes" to notes,
+            ("notes" to notes ?: "") as Pair<String, Any>,
             "durationMinutes" to durationMinutes,
             "rating" to rating,
             "date" to date,

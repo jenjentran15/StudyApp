@@ -199,4 +199,9 @@ class FirebaseRepository {
 
         awaitClose { listener.remove() }
     }
+
+    // Additional methods for compatibility with screens
+    fun getSubjects(): Flow<List<Subject>> = getAllSubjects()
+    suspend fun addSubject(subject: Subject): String = insertSubject(subject)
+    suspend fun addStudySession(session: StudySession): String = insertSession(session)
 }

@@ -64,7 +64,7 @@ fun SubjectDetailScreen(
         },
         floatingActionButton = {
             FloatingActionButton(
-                onClick = { /* TODO: Navigate to Add Study Session */ }
+                onClick = onNavigateToAddSession
             ) {
                 Icon(Icons.Default.Add, contentDescription = "Add Study Session")
             }
@@ -480,14 +480,14 @@ private fun StudySessionCard(
             }
 
             // Notes
-            if (session.notes.isNotEmpty()) {
+            if (session.notes?.isNotEmpty() == true) {
                 Spacer(modifier = Modifier.height(12.dp))
                 Surface(
                     color = MaterialTheme.colorScheme.surfaceVariant,
                     shape = RoundedCornerShape(8.dp)
                 ) {
                     Text(
-                        text = session.notes,
+                        text = session.notes ?: "",
                         style = MaterialTheme.typography.bodyMedium,
                         modifier = Modifier.padding(12.dp),
                         color = MaterialTheme.colorScheme.onSurfaceVariant

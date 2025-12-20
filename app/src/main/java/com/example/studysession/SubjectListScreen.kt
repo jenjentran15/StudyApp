@@ -28,6 +28,7 @@ fun SubjectListScreen(
     repository: FirebaseRepository,
     onNavigateToSubjectDetail: (String) -> Unit,
     onNavigateToAddSubject: () -> Unit,
+    onNavigateToEditSubject: (String) -> Unit,
     onNavigateBack: () -> Unit
 ) {
     val viewModel: SubjectListViewModel = viewModel(
@@ -115,7 +116,8 @@ fun SubjectListScreen(
                     subjects = uiState.subjects,
                     modifier = Modifier.padding(paddingValues),
                     onSubjectClick = onNavigateToSubjectDetail,
-                    onDeleteSubject = { showDeleteDialog = it }
+                    onDeleteSubject = { showDeleteDialog = it },
+                    onEditSubject = onNavigateToEditSubject
                 )
             }
         }
@@ -159,7 +161,8 @@ private fun SubjectListContent(
     subjects: List<SubjectWithStats>,
     modifier: Modifier = Modifier,
     onSubjectClick: (String) -> Unit,
-    onDeleteSubject: (Subject) -> Unit
+    onDeleteSubject: (Subject) -> Unit,
+    onEditSubject: (String) -> Unit
 ) {
     LazyColumn(
         modifier = modifier
@@ -179,7 +182,8 @@ private fun SubjectListContent(
             SubjectListItem(
                 subjectWithStats = subjectWithStats,
                 onClick = { onSubjectClick(subjectWithStats.subject.id) },
-                onDelete = { onDeleteSubject(subjectWithStats.subject) }
+                onDelete = { onDeleteSubject(subjectWithStats.subject) },
+                onEditSubject = onEditSubject
             )
         }
     }
@@ -243,7 +247,8 @@ private fun SubjectSummaryCard(
 private fun SubjectListItem(
     subjectWithStats: SubjectWithStats,
     onClick: () -> Unit,
-    onDelete: () -> Unit
+    onDelete: () -> Unit,
+    onEditSubject: (String) -> Unit
 ) {
     val subject = subjectWithStats.subject
     var showMenu by remember { mutableStateOf(false) }

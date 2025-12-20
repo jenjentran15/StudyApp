@@ -24,18 +24,33 @@ class SignUpActivity : AppCompatActivity() {
         val signupBtn = findViewById<Button>(R.id.signupBtn)
 
         signupBtn.setOnClickListener {
-            auth.createUserWithEmailAndPassword(
-                email.text.toString(),
-                password.text.toString()
-            ).addOnCompleteListener { task ->
-                if (task.isSuccessful) {
-                    val intent = Intent(this, MainActivity::class.java)
-                    startActivity(intent)
-                    finish()
-                } else {
-                    Toast.makeText(this, "Signup failed", Toast.LENGTH_SHORT).show()
-                }
+            val emailText = email.text.toString().trim()
+            val passwordText = password.text.toString().trim()
+
+            if (emailText.isEmpty() || passwordText.isEmpty()) {
+                Toast.makeText(this, "Please fill all fields", Toast.LENGTH_SHORT).show()
+                return@setOnClickListener
             }
+
+            if (passwordText.length < 6) {
+                Toast.makeText(this, "Password must be at least 6 characters", Toast.LENGTH_SHORT).show()
+                return@setOnClickListener
+            }
+
+            auth.createUserWithEmailAndPassword(emailText, passwordText)
+                .addOnCompleteListener { task ->
+                    if (task.isSuccessful) {
+                        val intent = Intent(this, MainActivity::class.java)
+                        startActivity(intent)
+                        finish()
+                    } else {
+                        Toast.makeText(
+                            this,
+                            task.exception?.message ?: "Signup failed",
+                            Toast.LENGTH_SHORT
+                        ).show()
+                    }
+                }
         }
     }
 }

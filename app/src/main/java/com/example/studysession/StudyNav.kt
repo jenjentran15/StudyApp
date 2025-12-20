@@ -7,7 +7,15 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.navArgument
 import com.example.studysession.data.repository.FirebaseRepository
-import com.example.studysession.ui.screens.*
+import com.example.studysession.ui.screens.DashboardScreen
+import com.example.studysession.ui.screens.SubjectListScreen
+import com.example.studysession.ui.screens.SubjectDetailScreen
+import com.example.studysession.AddSubjectScreen
+import com.example.studysession.EditSubjectScreen
+import com.example.studysession.AddStudySessionScreen
+import com.example.studysession.StatisticsScreen
+import com.example.studysession.ui.screens.EditStudySessionScreen
+
 sealed class Screen(val route: String) {
     object Dashboard : Screen("dashboard")
     object SubjectList : Screen("subject_list")
@@ -47,6 +55,9 @@ fun StudyNavGraph(
                 },
                 onNavigateToSubjectDetail = { subjectId ->
                     navController.navigate(Screen.SubjectDetail.createRoute(subjectId))
+                },
+                onNavigateToStatistics = {
+                    navController.navigate(Screen.Statistics.route)
                 }
             )
         }
@@ -58,6 +69,9 @@ fun StudyNavGraph(
                 },
                 onNavigateToAddSubject = {
                     navController.navigate(Screen.AddSubject.route)
+                },
+                onNavigateToEditSubject = { subjectId ->
+                    navController.navigate(Screen.EditSubject.createRoute(subjectId))
                 },
                 onNavigateBack = {
                     navController.popBackStack()

@@ -22,6 +22,8 @@ import com.example.studysession.data.model.Subject
 import com.example.studysession.data.model.StudySession
 import com.example.studysession.data.repository.FirebaseRepository
 import com.example.studysession.viewmodel.DashboardViewModel
+import androidx.navigation.NavController
+import androidx.navigation.compose.rememberNavController
 import java.text.SimpleDateFormat
 import java.util.*
 
@@ -30,7 +32,8 @@ import java.util.*
 fun DashboardScreen(
     repository: FirebaseRepository,
     onNavigateToSubjects: () -> Unit,
-    onNavigateToSubjectDetail: (String) -> Unit
+    onNavigateToSubjectDetail: (String) -> Unit,
+    onNavigateToStatistics: () -> Unit
 ) {
     val viewModel: DashboardViewModel = viewModel(
         factory = DashboardViewModelFactory(repository)

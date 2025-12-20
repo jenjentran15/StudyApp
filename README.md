@@ -1,7 +1,5 @@
-![image-2](https://github.com/user-attachments/assets/02637d1c-90ff-4fe0-b7ff-277ecbe1ccef)![image-4](https://github.com/user-attachments/assets/13321963-20c4-4353-aa7e-26a17db7679f)![image-5](https://github.com/user-attachments/assets/3e22d674-ec14-43ef-b1bb-5fd03065077d)![image-6](https://github.com/user-attachments/assets/27990809-9008-4961-9d98-3d00e4792c40)# Mobile Authentication App – Group Project
-
-##  Project Overview
-This project is a mobile application that implements a complete **user authentication flow**, including account creation, login, and navigation between authentication screens. 
+## Project Overview
+This project is a mobile application that implements a complete **user authentication flow**, including account creation, login, and navigation between authentication screens.  
 The app focuses on clean UI design, usability, and proper screen transitions to simulate a real-world login system commonly used in modern mobile applications.
 
 The goal of this project is to demonstrate:
@@ -26,64 +24,59 @@ The goal of this project is to demonstrate:
 ## Application Screenshots
 
 ### Login Screen
-![Login Screen](https://github.com/user-attachments/assets/34831232-aeda-4770-972b-fcfd4487a017)
-
+<img src="https://github.com/user-attachments/assets/34831232-aeda-4770-972b-fcfd4487a017" width="300"/>
 
 ### Study Dashboard
-![Study Dashboard](https://github.com/user-attachments/assets/9748ad37-9d5f-4f11-bd1a-b295ce8950c8)
-
+<img src="https://github.com/user-attachments/assets/9748ad37-9d5f-4f11-bd1a-b295ce8950c8" width="300"/>
 
 ### Subject Page
-![Subject Page](https://github.com/user-attachments/assets/75811800-be46-4ca7-8034-3c7ee6ae9a5c)
-
+<img src="https://github.com/user-attachments/assets/75811800-be46-4ca7-8034-3c7ee6ae9a5c" width="300"/>
 
 ### Add Subject
-![image-4](https://github.com/user-attachments/assets/731444ea-b7e3-4e5c-9d5e-5c15a3137ccc)
-
+<img src="https://github.com/user-attachments/assets/731444ea-b7e3-4e5c-9d5e-5c15a3137ccc" width="300"/>
 
 ### Add Study Session
-![image-6](https://github.com/user-attachments/assets/10fa138f-2452-49b2-b1e9-86c50e752a7b)
+<img src="https://github.com/user-attachments/assets/10fa138f-2452-49b2-b1e9-86c50e752a7b" width="300"/>
 
 ---
 
 ## Team Members
 
 | Name | CWID |
-|-----|------|
+|------|------|
 | **Kamilo Ramirez** | 885306811 |
 | **Zunaira Rahat** | 848850806 |
 | **Jenny Tran** | 810200444 |
 
 ---
 
-##  Tech Stack
-- Mobile Application Framework (Android / React Native / Flutter — depending on implementation)
+## Tech Stack
+- Android (Android Studio)
 - Git & GitHub for version control
 - UI components for form handling and navigation
 
 ---
 
-## Youtube Link
-
+## YouTube Link
 https://youtu.be/shtopen0vxc
 
---
+---
 
 ## Project Setup Guide
 
-# Prerequisites
+### Prerequisites
 - Git installed
 - Android Studio installed
 - Android Emulator or physical Android device
 
-# Instructions
+### Instructions
 - Clone this repository
 - Open Android Studio
-- Select “Open an existing project”
+- Select **“Open an existing project”**
 - Navigate to the cloned repository folder and open it
 - Allow Gradle to sync and finish building
 - Run the project using an emulator or connected Android device
 
---
+---
 
-CSUF 2025 CPSC 411
+CSUF 2025 — CPSC 411
